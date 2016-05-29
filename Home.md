@@ -3,7 +3,7 @@ Welcome to the adjustfoil wiki!<br>
 
 私の環境が、Ubuntu 14.04 (64)で、ホスト・x86-64 win7 のVirtualBox環境です。<br><br>
 
-D言語ということで、dmd を、debian用の物でdmdのHPからダウンロード、ubuntuソフトウェアセンターで開いて、ここからインストールしました。
+D言語ということで、dmd を、debian用の物でdmdのHPからダウンロード、ubuntuソフトウェアセンターで開いて、そこからインストールしました。
 dmd ; https://dlang.org/download.html <br><br>
 
 コンパイルやビルドやよく分かりません。が、下の方のブログを参考に動くようになりました。<br>
