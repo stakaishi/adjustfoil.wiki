@@ -13,3 +13,5 @@ D言語でHello would ; http://flyinghighagain.hatenablog.com/entry/2014/04/05/1
 
 （make は、いらないよとのメッセージでした...。...?）
 
+![左のtest1が元、右のtestxxx3-2が変換後です](http://shoh5556.tumblr.com/private/image/145094395437/tumblr_o7xmi38sno1tsce5r)
+
