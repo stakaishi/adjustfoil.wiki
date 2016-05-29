@@ -1,5 +1,5 @@
 Welcome to the adjustfoil wiki!<br>
-（ぜんぜんよくわからないのですが。。。）cristappj様のadjustfoilを使いたいと思ったもののうまくいかず、なんやかややりまして、それっぽいものが私の環境でもできたのでメモしたく。<br><br>
+（ぜんぜんよくわからないのですが。。。）cristappj様のadjustfoil　https://github.com/cristappj/adjustfoil　を使いたいと思ったもののうまくいかず、なんやかややりまして、それっぽいものが私の環境でもできたのでメモしたく。<br><br>
 
 私の環境が、Ubuntu 14.04 (64)で、ホスト・x86-64 win7 のVirtualBox環境です。<br><br>
 
