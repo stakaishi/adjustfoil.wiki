@@ -11,9 +11,9 @@ D言語でHello would ; http://flyinghighagain.hatenablog.com/entry/2014/04/05/1
 .d プログラムを入れたディレクトリにプロンプトで入って。dmd adjustfoil で、実行形式ファイルが出来て。<br>
 のち、sudo make install で、他のディレクトリからもadjustfoil で起動しました。<br><br>
 
-（make は、いらないよとのメッセージでした...。...?）<br><br>
+（make をプロンプトで打ったところ、makeは、いらないよとのメッセージでした...。...?）<br><br>
 
-![](https://scontent.xx.fbcdn.net/v/t1.0-0/s480x480/13335717_1353846297964491_8177036913697214386_n.jpg?oh=ba1b35bd1cf1eedf5249ef695cc2422b&oe=57DAF246)
+![左が座標txtオリジナル、右が変換後です](https://scontent.xx.fbcdn.net/v/t1.0-0/s480x480/13335717_1353846297964491_8177036913697214386_n.jpg?oh=ba1b35bd1cf1eedf5249ef695cc2422b&oe=57DAF246)
 
 
 
