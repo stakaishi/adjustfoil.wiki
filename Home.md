@@ -11,6 +11,8 @@ D言語でHello would ; http://flyinghighagain.hatenablog.com/entry/2014/04/05/1
 .d プログラムを入れたディレクトリにプロンプトで入って。dmd adjustfoil で、実行形式ファイルが出来て。<br>
 のち、sudo make install で、他のディレクトリからもadjustfoil で起動しました。<br><br>
 
+HOME直下のbinにあるためか、HOME直下につくったファイルにいれたためか、vi ~/.profileのほうで、PATH="$HOME/bin:$PATH"　で、パスが通ってまして？、とくにパスを通さなくちゃ等でつまずくことはありませんでした。。。
+
 （make をプロンプトで打ったところ、makeは、いらないよとのメッセージでした...。...?）<br><br>
 
 フォークさせてもらって、少しかえさせて頂きました、うまくいかなくて。。。（そのたびにdmd adjustfoil をやりました...。）<br><br>
