@@ -13,7 +13,7 @@ D言語でHello would ; http://flyinghighagain.hatenablog.com/entry/2014/04/05/1
 
 （make は、いらないよとのメッセージでした...。...?）<br><br>
 
-![](http://shoh5556.tumblr.com/image/145094395437)
+![](https://scontent.xx.fbcdn.net/v/t1.0-0/s480x480/13335717_1353846297964491_8177036913697214386_n.jpg?oh=ba1b35bd1cf1eedf5249ef695cc2422b&oe=57DAF246)
 
 
 
