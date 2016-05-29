@@ -1,15 +1,15 @@
-Welcome to the adjustfoil wiki!
-（ぜんぜんよくわからないのですが。。。）cristappj様のadjustfoilを使いたいと思ったもののうまくいかず、なんやかややりまして、それっぽいものが私の環境でもできたのでメモしたく。
+Welcome to the adjustfoil wiki!<br>
+（ぜんぜんよくわからないのですが。。。）cristappj様のadjustfoilを使いたいと思ったもののうまくいかず、なんやかややりまして、それっぽいものが私の環境でもできたのでメモしたく。<br><br>
 
-私の環境が、Ubuntu 14.04 (64)で、ホスト・x86-64 win7 のVirtualBox環境です。
+私の環境が、Ubuntu 14.04 (64)で、ホスト・x86-64 win7 のVirtualBox環境です。<br><br>
 
 D言語ということで、dmd を、debian用の物でdmdのHPからダウンロード、ubuntuソフトウェアセンターで開いて、ここからインストールしました。
-dmd ; https://dlang.org/download.html
+dmd ; https://dlang.org/download.html <br><br>
 
-コンパイルやビルドやよく分かりません。が、下の方のブログを参考に動くようになりました。
-D言語でHello would ; http://flyinghighagain.hatenablog.com/entry/2014/04/05/123158
-.d プログラムを入れたディレクトリにプロンプトで入って。dmd adjustfoil で、実行形式ファイルが出来て。
-のち、sudo make install で、他のディレクトリからもadjustfoil で起動しました。
+コンパイルやビルドやよく分かりません。が、下の方のブログを参考に動くようになりました。<br>
+D言語でHello would ; http://flyinghighagain.hatenablog.com/entry/2014/04/05/123158 <br>
+.d プログラムを入れたディレクトリにプロンプトで入って。dmd adjustfoil で、実行形式ファイルが出来て。<br>
+のち、sudo make install で、他のディレクトリからもadjustfoil で起動しました。<br><br>
 
 （make は、いらないよとのメッセージでした...。...?）
 
