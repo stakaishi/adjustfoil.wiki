@@ -9,7 +9,7 @@ dmd ; https://dlang.org/download.html <br><br>
 コンパイルやビルドやよく分かりません。が、下の方のブログを参考に動くようになりました。<br>
 D言語でHello would ; http://flyinghighagain.hatenablog.com/entry/2014/04/05/123158 <br>
 .d プログラムを入れたディレクトリにプロンプトで入って。dmd adjustfoil で、実行形式ファイルが出来て。<br>
-のち、sudo make install で、他のディレクトリからもadjustfoil で起動しました。<br><br>
+のち、sudo make install で、他のディレクトリに入ってからも、adjustfoil で起動できるようになりました。<br><br>
 
 HOME直下のbinにあるためか、HOME直下につくったファイルにいれたためか、vi ~/.profileのほうで、PATH="$HOME/bin:$PATH"　で、パスが通ってまして？、とくにパスを通さなくちゃ等でつまずくことはありませんでした。。。
 
